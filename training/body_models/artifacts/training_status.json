@@ -1,0 +1,32 @@
+{
+  "updated_at": "2026-04-25 19:52:45",
+  "models": [
+    {
+      "model": "bone_xray",
+      "status": "completed",
+      "config": "configs\\bone_xray.json",
+      "returncode": 0
+    },
+    {
+      "model": "brain_mri",
+      "status": "completed",
+      "config": "configs\\brain_mri.json",
+      "returncode": 0
+    },
+    {
+      "model": "kidney_ct",
+      "status": "waiting_for_data",
+      "detail": "missing train/val/test folders"
+    },
+    {
+      "model": "liver_ct",
+      "status": "waiting_for_data",
+      "detail": "missing train/val/test folders"
+    },
+    {
+      "model": "lung_ct",
+      "status": "waiting_for_data",
+      "detail": "missing train/val/test folders"
+    }
+  ]
+}

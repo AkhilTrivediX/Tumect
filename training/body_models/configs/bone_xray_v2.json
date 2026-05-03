@@ -1,0 +1,17 @@
+{
+  "name": "bone_xray_v2",
+  "task": "bone X-ray tumor classification improved balanced run",
+  "data_dir": "data/bone_xray",
+  "output_dir": "artifacts/bone_xray_v2",
+  "model": "efficientnet_b0",
+  "epochs": 40,
+  "batch_size": 48,
+  "learning_rate": 0.00006,
+  "weight_decay": 0.0004,
+  "num_workers": 4,
+  "image_size": 224,
+  "classes": ["normal", "benign_tumor", "malignant_tumor"],
+  "class_weights": true,
+  "weighted_sampler": true,
+  "label_smoothing": 0.05
+}

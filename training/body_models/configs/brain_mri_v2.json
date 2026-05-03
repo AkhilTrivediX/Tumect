@@ -1,0 +1,17 @@
+{
+  "name": "brain_mri_v2",
+  "task": "brain MRI tumor type classification improved run",
+  "data_dir": "data/brain_mri",
+  "output_dir": "artifacts/brain_mri_v2",
+  "model": "efficientnet_b0",
+  "epochs": 35,
+  "batch_size": 48,
+  "learning_rate": 0.00008,
+  "weight_decay": 0.0002,
+  "num_workers": 4,
+  "image_size": 224,
+  "classes": ["glioma", "meningioma", "pituitary"],
+  "class_weights": true,
+  "weighted_sampler": false,
+  "label_smoothing": 0.03
+}

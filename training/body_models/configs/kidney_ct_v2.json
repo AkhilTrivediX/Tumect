@@ -1,0 +1,17 @@
+{
+  "name": "kidney_ct_v2",
+  "task": "kidney CT tumor slice classification with ROI cropping",
+  "data_dir": "data/kidney_ct_v2",
+  "output_dir": "artifacts/kidney_ct_v2",
+  "model": "efficientnet_b0",
+  "epochs": 30,
+  "batch_size": 40,
+  "learning_rate": 0.00008,
+  "weight_decay": 0.00015,
+  "num_workers": 4,
+  "image_size": 224,
+  "class_weights": true,
+  "weighted_sampler": true,
+  "label_smoothing": 0.04,
+  "classes": ["no_tumor", "tumor"]
+}

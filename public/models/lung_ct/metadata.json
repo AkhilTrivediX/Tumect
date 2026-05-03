@@ -1,0 +1,17 @@
+{
+  "name": "Tumect Lung CT v1",
+  "modelFile": "/models/lung_ct/tumect-lung-ct.onnx",
+  "classes": ["no_tumor", "nodule_or_tumor"],
+  "input": {
+    "name": "image",
+    "shape": [1, 3, 224, 224],
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225]
+  },
+  "metrics": {
+    "validationAccuracy": 0.9953488372093023,
+    "testAccuracy": 1.0,
+    "bestEpoch": 10
+  },
+  "datasetNote": "Trained from MSD Task06 Lung CT volumes converted into 2D tumor or no_tumor slices."
+}

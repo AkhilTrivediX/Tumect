@@ -1,0 +1,9 @@
+torch
+torchvision
+numpy
+pillow
+scikit-learn
+matplotlib
+tqdm
+nibabel
+h5py

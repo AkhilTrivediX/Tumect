@@ -1,0 +1,17 @@
+{
+  "name": "Tumect Liver CT v1",
+  "modelFile": "/models/liver_ct/tumect-liver-ct.onnx",
+  "classes": ["no_tumor", "tumor"],
+  "input": {
+    "name": "image",
+    "shape": [1, 3, 224, 224],
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225]
+  },
+  "metrics": {
+    "validationAccuracy": 0.9979,
+    "testAccuracy": null,
+    "bestEpoch": 5
+  },
+  "datasetNote": "Current best checkpoint exported from MSD Task03 Liver CT slice training while the longer training pass continues."
+}

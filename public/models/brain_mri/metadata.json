@@ -1,0 +1,17 @@
+{
+  "name": "Tumect Brain MRI v2",
+  "modelFile": "/models/brain_mri/tumect-brain-mri-v2.onnx",
+  "classes": ["glioma", "meningioma", "pituitary"],
+  "input": {
+    "name": "image",
+    "shape": [1, 3, 224, 224],
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225]
+  },
+  "metrics": {
+    "validationAccuracy": 0.9747368421052631,
+    "testAccuracy": 0.9732142857142857,
+    "bestEpoch": 14
+  },
+  "datasetNote": "Trained on the open Figshare brain tumor dataset with glioma, meningioma, and pituitary classes. This artifact does not include a no-tumor class yet."
+}

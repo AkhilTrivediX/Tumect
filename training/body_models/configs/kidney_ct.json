@@ -1,0 +1,16 @@
+{
+  "name": "kidney_ct",
+  "task": "kidney CT tumor slice classification",
+  "data_dir": "data/kidney_ct",
+  "output_dir": "artifacts/kidney_ct",
+  "model": "efficientnet_b0",
+  "epochs": 25,
+  "batch_size": 48,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "num_workers": 4,
+  "image_size": 224,
+  "class_weights": true,
+  "weighted_sampler": true,
+  "classes": ["no_tumor", "tumor"]
+}

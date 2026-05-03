@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Tumect icon">
+  <rect width="512" height="512" rx="96" fill="#0f172a"/>
+  <path d="M146 132h220v56h-80v192h-60V188h-80z" fill="#f8fafc"/>
+  <circle cx="342" cy="344" r="42" fill="#22d3ee"/>
+  <path d="M319 344h46M342 321v46" stroke="#0f172a" stroke-width="18" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "Tumect Bone X-ray v1",
+  "modelFile": "/models/bone_xray/tumect-bone-xray.onnx",
+  "classes": ["benign_tumor", "malignant_tumor", "normal"],
+  "input": {
+    "name": "image",
+    "shape": [1, 3, 224, 224],
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225]
+  },
+  "metrics": {
+    "validationAccuracy": 0.8307692307692308,
+    "testAccuracy": 0.764065335753176,
+    "bestEpoch": 22
+  },
+  "datasetNote": "Trained on the BTXRD bone X-ray dataset with benign tumor, malignant tumor, and normal classes."
+}

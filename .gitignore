@@ -1,0 +1,49 @@
+# dependencies
+node_modules/
+.pnp/
+.pnp.*
+
+# Next.js output
+.next/
+out/
+build/
+
+# local environment
+.env
+.env.*
+!.env.example
+.vercel/
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# TypeScript / test output
+*.tsbuildinfo
+coverage/
+
+# operating system files
+.DS_Store
+Thumbs.db
+
+# Python training workspace
+__pycache__/
+*.pyc
+.venv/
+venv/
+training/**/downloads/
+training/**/data/
+training/**/runs/
+training/**/logs/
+training/**/*.pt
+training/**/*.pth
+training/**/*.h5
+training/**/*.tflite
+training/**/*.bin
+training/**/*.onnx
+
+# generated report exports
+deliverables/
+references/
